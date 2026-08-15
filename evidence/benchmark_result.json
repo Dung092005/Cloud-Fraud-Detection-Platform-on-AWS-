@@ -1,0 +1,27 @@
+{
+  "dataset_rows": 284807,
+  "dataset_columns": 31,
+  "train_samples": 182276,
+  "val_samples": 45569,
+  "test_samples": 56962,
+  "data_load_time_seconds": 2.0736194179999075,
+  "training_time_seconds": 3.4918093480000607,
+  "best_iteration": 88,
+  "auc_roc": 0.9180525966717582,
+  "accuracy": 0.97881043502686,
+  "f1_score": 0.12218181818181818,
+  "precision": 0.06577916992952232,
+  "recall": 0.8571428571428571,
+  "inference_latency_1_row_ms": 1.7252839998036507,
+  "inference_throughput_1000_rows_per_second": 225090.42443895197,
+  "model": {
+    "type": "LGBMClassifier",
+    "device": "cpu",
+    "n_estimators": 200,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "scale_pos_weight": 577.6539682539683,
+    "early_stopping_rounds": null,
+    "random_state": 42
+  }
+}
